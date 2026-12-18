@@ -1,0 +1,341 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Calendario de becas completas 2027</title>
+<meta name="claude:search" content="Calendario interactivo de becas completas de posgrado para 2027, exclusivo del campus premium de la Escuela de becas. Muestra en una línea de tiempo o mes a mes cuándo abre y cierra cada convocatoria, con colores según el tiempo que queda. Al tocar una beca se abren sus requisitos, costos, enlace oficial y la invitación a una consulta gratuita de mentoría 1:1.">
+<meta name="description" content="Las becas completas de 2027 con requisitos, costos y fechas. Exclusivo del campus premium de la Escuela de becas.">
+<link rel="icon" type="image/png" href="miniatura.png"><link rel="apple-touch-icon" href="miniatura.png">
+<meta property="og:type" content="website"><meta property="og:title" content="Calendario de becas completas 2027"><meta property="og:description" content="Las becas completas de 2027 con requisitos, costos y fechas. Exclusivo del campus premium de la Escuela de becas.">
+<meta property="og:url" content="https://escueladebecas.github.io/calendario/completas/"><meta property="og:image" content="https://escueladebecas.github.io/calendario/completas/miniatura.png"><meta name="twitter:card" content="summary">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,600;0,800;1,500&family=Lexend+Deca:wght@300;400;600;700&display=swap" rel="stylesheet">
+<style>
+/* Manual visual Escuela de becas: navy #183E56, vino #9F393F, crema #FFFED7, lima #E5FFA9, sage #B0DB92, coral #F48478 (solo textos grandes). Gris propuesto #D9D8CE. */
+:root{color-scheme:light dark;--navy:#183E56;--lime:#E5FFA9;--sage:#B0DB92;--coral:#F48478;--cream:#FFFED7;
+--bg:light-dark(#FFFED7,#0f2433);--card:light-dark(#fff,#183E56);--ink:light-dark(#183E56,#FFFED7);--mut:light-dark(#4A5560,#c9d3d9);
+--wine:light-dark(#9F393F,#F48478);--gray:light-dark(#D9D8CE,#3a4a56);--gray-ink:light-dark(#4A5560,#e3e2d8);--line:light-dark(#e7e4c4,#2b4e66)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}[hidden]{display:none!important}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Lexend Deca",system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Playfair Display",Georgia,serif;line-height:1.05;margin:0;text-wrap:balance}
+a{color:inherit}button{font:inherit;color:inherit}
+.band{padding-block:clamp(28px,4vw,56px);padding-inline:max(5vw,16px)}
+.wrap{max-width:1240px;margin:0 auto}
+.scroll{overflow-x:auto}
+:focus-visible{outline:3px solid var(--coral);outline-offset:2px}
+.st{display:inline-flex;align-items:center;gap:6px;border-radius:999px;padding:6px 12px;font-size:13px;font-weight:600;white-space:nowrap}
+.st.v{background:var(--sage);color:#183E56}.st.g{background:var(--gray);color:var(--gray-ink)}.st.p{border:1.5px dashed currentColor;color:var(--ink)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.top{background:#183E56;color:#FFFED7;position:relative;overflow:hidden}
+.top .wrap{position:relative;z-index:1}
+.top img{width:170px;height:auto;display:block}
+.kick{margin:26px 0 10px;color:var(--lime);font-weight:600;font-size:15px}
+.top h1{font-size:clamp(34px,5.4vw,56px);font-weight:800;max-width:15ch}.top h1 em{font-style:italic}
+.lead{max-width:60ch;margin:16px 0 26px;font-size:17px;opacity:.95}
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,180px),1fr));gap:12px;max-width:900px}
+.kpi{border-radius:18px;padding:14px 18px;display:flex;align-items:center;gap:14px}
+.kpi b{font:800 clamp(34px,4vw,44px)/1 "Playfair Display",serif}
+.kpi span{font-size:14px;line-height:1.3}
+.k1{background:#FFFED7;color:#183E56}.k2{background:#9F393F;color:#FFFED7}.k3{background:#B0DB92;color:#183E56}.k4{background:#D9D8CE;color:#4A5560}
+.deco{position:absolute;right:-40px;top:20px;width:min(46vw,520px);opacity:.95;pointer-events:none}
+@media(max-width:820px){.deco{opacity:.25;right:-120px}}
+</style>
+<header class="band top">
+  <svg class="deco" viewBox="0 0 400 400" aria-hidden="true">
+    <path d="M200 20l38 92 92-38-38 92 92 38-92 38 38 92-92-38-38 92-38-92-92 38 38-92-92-38 92-38-38-92 92 38z" fill="#E5FFA9"/>
+    <path d="M330 250l14 34 34-14-14 34 34 14-34 14 14 34-34-14-14 34-14-34-34 14 14-34-34-14 34-14-14-34 34 14z" fill="#F48478"/>
+    <defs><pattern id="dt5" width="18" height="18" patternUnits="userSpaceOnUse"><circle cx="5" cy="5" r="4" fill="#FFFED7"/></pattern></defs>
+    <rect x="40" y="300" width="108" height="72" fill="url(#dt5)"/>
+  </svg>
+  <div class="wrap">
+    <img src="logo.png" alt="Escuela de becas" width="534" height="170">
+    <p class="kick">Escuela de becas ✧ campus premium</p>
+    <h1>Calendario de becas <em>COMPLETAS</em> <span class="yr">2027</span></h1>
+    <p class="lead">Las becas que cubren matrícula y manutención, con requisitos, costos y lo que debes tener en cuenta para aplicar a tiempo.</p>
+    <div class="kpis" id="kpis"></div>
+  </div>
+</header>
+
+<style>
+.gate{background:var(--card);text-align:left}
+.gate .wrap{max-width:640px}
+.gate h2{font-size:clamp(26px,3.4vw,36px)}
+.gate p{margin:10px 0 18px}
+.gate form{display:flex;gap:10px;flex-wrap:wrap}
+.gate input{font-size:16px;padding:10px 14px;border-radius:12px;border:1.5px solid var(--line);background:var(--bg);color:var(--ink);min-height:48px;flex:1 1 220px;text-transform:uppercase}
+.gate button{border:0;background:#183E56;color:#E5FFA9;font-weight:700;border-radius:12px;min-height:48px;padding:10px 20px;cursor:pointer}
+.gate .err{color:var(--wine);font-weight:600;min-height:1.5em;margin:10px 0 0}
+</style>
+<section class="band gate" id="gate" hidden><div class="wrap">
+  <h2>Exclusivo del campus premium ✧</h2>
+  <p>Escribe el código de acceso que encuentras en la sección premium del campus en Skool.</p>
+  <form id="gform"><input id="gcode" autocomplete="off" aria-label="Código de acceso" placeholder="Código de acceso"><button type="submit">Entrar</button></form>
+  <p class="err" id="gerr" role="alert"></p>
+  <p style="font-size:14px;color:var(--mut)">¿Todavía no eres premium? <a href="https://www.skool.com/escuela-de-becas-5543/plans" target="_blank" rel="noopener">Conoce el plan premium</a>.</p>
+</div></section>
+
+<style>
+.how{background:var(--card);border-bottom:1px solid var(--line)}
+.how .wrap{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:18px 28px;align-items:start}
+.how h2{font-size:24px;grid-column:1/-1}
+.how p{margin:8px 0 0;font-size:14px;color:var(--mut)}
+</style>
+<section class="band how" id="como-usar" data-lock><div class="wrap">
+  <h2>Cómo usar este calendario</h2>
+  <div><span class="st v">Te quedan X meses</span><p>A tiempo: quedan 3 meses o más antes del cierre. Hay tiempo para preparar bien tu aplicación.</p></div>
+  <div><span class="st g">Cierra pronto</span><p>Cierra en menos de 3 meses: ya no alcanza el tiempo. Te mostramos cuándo vuelve a abrir.</p></div>
+  <div><span class="st p">Fechas por confirmar</span><p>Abre varias veces al año o depende de cada universidad. Revisa la página oficial.</p></div>
+  <div><span class="st" style="background:var(--navy);color:var(--lime)">Toca una beca ✎</span><p>Se abren sus requisitos, el enlace oficial y lo que tienes en el campus para prepararte.</p></div>
+</div></section>
+
+<style>
+.tools{display:flex;flex-wrap:wrap;gap:14px 18px;align-items:flex-end;margin-bottom:18px}
+.fld{display:flex;flex-direction:column;gap:6px}
+.fld.q{flex:1 1 240px;max-width:360px}
+.lb{font-size:13.5px;font-weight:600;color:var(--wine)}
+.tools input{font-size:16px;padding:10px 14px;border-radius:12px;border:1.5px solid var(--line);background:var(--card);color:var(--ink);min-height:44px;width:100%}
+.seg{display:inline-flex;background:var(--card);border:1.5px solid var(--line);border-radius:14px;padding:3px;flex-wrap:wrap}
+.seg button{border:0;background:none;padding:8px 14px;border-radius:11px;min-height:40px;cursor:pointer;font-size:14px}
+.seg button[aria-pressed=true]{background:var(--navy);color:var(--lime);font-weight:600}
+.count{font-size:14px;color:var(--mut);margin-left:auto}
+.sec-h{display:flex;align-items:baseline;gap:12px;flex-wrap:wrap;margin:8px 0 14px}
+.sec-h h2{font-size:clamp(28px,3.4vw,38px)}
+</style>
+<main class="band" id="calendario" data-lock><div class="wrap">
+  <div class="sec-h"><h2>Tu <span class="yr">2027</span>, beca por beca</h2><span class="count" id="count"></span></div>
+  <div class="tools">
+    <label class="fld q"><span class="lb">Busca por beca o por país</span><input id="q" type="search" placeholder="Ej.: Chevening o Japón"></label>
+    <div class="fld"><span class="lb" id="lb-st">Filtra por tiempos</span>
+    <div class="seg" role="group" aria-labelledby="lb-st" id="fst">
+      <button data-v="todas" aria-pressed="true">Todas</button><button data-v="v" aria-pressed="false">A tiempo</button><button data-v="g" aria-pressed="false">Cierran pronto</button><button data-v="p" aria-pressed="false">Por confirmar</button>
+    </div></div>
+    <div class="fld"><span class="lb" id="lb-v">Elige la vista</span>
+    <div class="seg" role="group" aria-labelledby="lb-v" id="fview">
+      <button data-v="linea" aria-pressed="true">Línea de tiempo</button><button data-v="meses" aria-pressed="false">Mes a mes</button>
+    </div></div>
+  </div>
+
+<style>
+.gantt{background:var(--card);border-radius:18px;border:1px solid var(--line);min-width:820px;padding:6px 0}
+.gr{display:grid;grid-template-columns:250px repeat(12,minmax(0,1fr));align-items:center;min-height:52px;border-top:1px solid var(--line)}
+.gh{border:0;min-height:34px;font-size:13px;color:var(--mut);text-align:center}
+.gh .now{background:color-mix(in srgb,var(--coral) 22%,transparent);border-radius:8px;color:var(--ink);font-weight:600}
+button.gr{width:100%;background:none;border-inline:0;border-bottom:0;padding:0;cursor:pointer;text-align:left}
+button.gr:hover{background:color-mix(in srgb,var(--sage) 18%,transparent)}
+.gn{padding:6px 14px;font-size:14px;line-height:1.25;grid-row:1}
+.gn b{display:block;font-weight:600}.gn small{color:var(--wine);font-size:12.5px}
+.bar{grid-row:1;height:30px;margin:0 3px;border-radius:9px;display:flex;align-items:center;padding:0 10px;font-size:12.5px;font-weight:600;white-space:nowrap;overflow:visible}
+.bar.v{background:var(--sage);color:#183E56}.bar.g{background:var(--gray);color:var(--gray-ink)}.bar.p{border:1.5px dashed var(--ink);color:var(--ink)}
+.var{margin-top:22px}.var h3{font-size:22px;margin-bottom:10px}
+</style>
+  <section id="v-linea"><div class="scroll"><div class="gantt" id="gantt"></div></div>
+    <div class="var" id="varlist"></div></section>
+
+<style>
+.month{margin:26px 0 10px;display:flex;flex-wrap:wrap;align-items:baseline;gap:4px 12px}
+.month h3{font-size:clamp(24px,3vw,32px)}.month span{color:var(--mut);font-size:14px}
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,290px),1fr));gap:12px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:16px 18px;text-align:left;cursor:pointer;display:flex;flex-direction:column;gap:8px;min-height:44px}
+.card:hover{border-color:var(--sage)}
+.card b{font-size:16px;line-height:1.3}.card small{color:var(--wine);font-size:13px}
+.card .dt{font-size:13.5px;color:var(--mut)}
+.empty{color:var(--mut);font-size:14px;font-style:italic}
+</style>
+  <section id="v-meses" hidden></section>
+</div></main>
+
+<style>
+dialog{border:0;padding:0;border-radius:22px;width:min(820px,calc(100vw - 20px));max-height:92vh;background:var(--bg);color:var(--ink);box-shadow:0 30px 80px -20px rgba(10,30,45,.6)}
+dialog::backdrop{background:rgba(15,36,51,.6)}
+.dh{background:#183E56;color:#FFFED7;padding:22px 24px 20px;position:relative}
+.dh h2{font-size:clamp(26px,3.6vw,36px);padding-right:44px}
+.dh .org{margin:8px 0 14px;color:var(--lime);font-size:14px}
+.x{position:absolute;top:12px;right:12px;width:44px;height:44px;border-radius:50%;border:0;background:rgba(255,254,215,.14);color:#FFFED7;font-size:22px;cursor:pointer}
+.db{padding:20px 24px 24px;display:grid;gap:18px}
+.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,160px),1fr));gap:10px}
+.fact{background:var(--card);border-radius:14px;padding:10px 14px;font-size:14px}
+.fact b{display:block;color:var(--wine);font-size:12.5px;font-weight:600}
+.blk h3{font-size:21px;margin-bottom:8px}
+.blk p{margin:0 0 10px;font-size:15px}
+.req{margin:0;padding-left:20px;font-size:15px}.req li{margin:5px 0}
+.go{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:10px 20px;border-radius:14px;background:#183E56;color:#E5FFA9;font-weight:700;text-decoration:none}
+.url{font-size:13px;color:var(--mut);overflow-wrap:anywhere;margin-top:6px}
+.camp{background:#183E56;color:#FFFED7;border-radius:18px;padding:18px 20px}
+.camp h3{color:#E5FFA9}.camp ul{margin:6px 0 14px;padding-left:20px;font-size:14.5px}
+.camp .ctas{display:flex;gap:10px;flex-wrap:wrap}
+.opts{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,250px),1fr));gap:12px;margin-top:6px}
+.opt{background:#21506d;border-radius:14px;padding:16px 18px;display:flex;flex-direction:column;gap:8px;align-items:flex-start}
+.opt h4{margin:0;font:600 17px/1.3 "Lexend Deca",system-ui,sans-serif;color:#FFFED7}
+.opt p{margin:0;font-size:14.5px}.opt ul{margin:0 0 6px;padding-left:20px;font-size:14px}
+.opt .btn{margin-top:auto}
+.opt.hi{background:#E5FFA9;color:#183E56}.opt.hi h4{color:#183E56}.opt.hi .btn.l{background:#183E56;color:#E5FFA9}
+.btn{display:inline-flex;align-items:center;min-height:44px;padding:8px 18px;border-radius:12px;font-weight:700;text-decoration:none}
+.btn.l{background:#E5FFA9;color:#183E56}.btn.o{border:1.5px solid #E5FFA9;color:#E5FFA9}
+.shots{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,200px),1fr));gap:12px;margin:4px 0 16px}.shots figure{margin:0}.shots img{width:100%;height:auto;aspect-ratio:16/10;object-fit:cover;object-position:top;border-radius:12px;display:block;background:#21506d}.shots figcaption{font-size:13px;margin-top:6px;color:#e3e2d8}.camp .note{margin:0 0 14px;font-size:14.5px;color:#E5FFA9}
+.nav{display:flex;justify-content:space-between;gap:10px}
+.nav button{border:1.5px solid var(--line);background:var(--card);border-radius:12px;min-height:44px;padding:8px 14px;cursor:pointer}
+</style>
+<dialog id="dlg" aria-labelledby="dt"><div id="dbody"></div></dialog>
+
+<style>
+.ban{background:#B0DB92;display:flex;justify-content:center;padding:26px 16px}.ban img{display:block;width:190px;max-width:60%;height:auto}
+.end{background:#183E56;color:#FFFED7}
+.end .wrap{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:18px}
+.endc{background:#21506d;border-radius:20px;padding:24px}
+.endc h2{font-size:clamp(24px,3vw,32px)}.endc p{margin:10px 0 18px}
+.endc small{display:block;margin-top:10px;color:var(--sage)}
+.foot{font-size:13px;color:var(--mut)}
+</style>
+<div class="ban"><img src="logo-franja.png" alt="Escuela de becas" width="534" height="170"></div>
+<section class="band end" id="contacto"><div class="wrap">
+  <div class="endc"><h2>¿Te gustó este calendario?</h2><p>Déjanos tus comentarios, dudas o inquietudes.</p>
+    <a class="btn l" href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=comunidad@escueladebecas.com&amp;su=Comentarios%20sobre%20el%20calendario%20de%20becas" target="_blank" rel="noopener">Escríbenos</a><small>comunidad@escueladebecas.com</small></div>
+
+  <div class="endc"><h2>¿Quieres acompañamiento 1:1?</h2><p>Agenda tu consulta gratuita para saber cómo podemos ayudarte con tu postulación.</p>
+    <a class="btn l" href= + CAL +  target="_blank" rel="noopener">Agenda tu consulta gratuita →</a></div>
+</div></section>
+<footer class="band foot"><div class="wrap">Fechas aproximadas según la última convocatoria de cada beca, tomadas de la base de datos de la Escuela de becas. El tiempo que te queda se calcula con la fecha de hoy. Confirma siempre en la página oficial antes de postularte. ✧ Escuela de becas</div></footer>
+
+<script>
+{
+const SNAP=[["Mostrar", "Beca", "Completa", "País destino", "Institución", "Nivel", "Público", "Qué cubre", "Requisitos (uno por línea)", "Enlace oficial", "Fecha de apertura", "Fecha de cierre", "Abre (texto)", "Cierra (texto)", "Próxima convocatoria (si ya cerró)", "Costo de aplicación", "Ten en cuenta", "Fila BDD"], ["Sí", "Jóvenes a la E · Talentos Excepcionales", "Sí", "Colombia (Bogotá)", "Agencia Atenea (Alcaldía de Bogotá)", "Pregrado", "Jóvenes de hasta 28 años que terminaron el bachillerato en un colegio oficial de Bogotá con los mejores puntajes del Saber 11, o artistas y deportistas destacados validados por las entidades distritales", "Gratuidad total de la matrícula en instituciones privadas, más apoyos para el sostenimiento según la convocatoria.", "Colegio oficial de Bogotá, Saber 11 presentado en Bogotá, hasta 28 años\nInscripción en la plataforma SICORE", "https://www.agenciaatenea.gov.co/convocatorias/convocatoria-jovenes-la-e-6-educacion-superior-en-instituciones-publicas", "2026-12-29", "2027-01-12", "29 dic 2026", "12 ene 2027", "dic 2027", "Gratuita", "Solo para Bogotá. Atenea invita directamente a los preseleccionados a inscribirse.", "70"], ["Sí", "Erasmus Mundus Joint Masters (EMJM)", "Sí", "Mínimo 2 países europeos diferentes (movilidad obligatoria).", "Comisión Europea (Unión Europea)", "Maestría", "Estudiantes de excelencia de todo el mundo, incluyendo latinoamericanos (Categoría 1).", "Beca Completa: Estipendio mensual de €1,300 (por máx. 24 meses), cubre matrícula y costos de viaje/instalación.", "Título de pregrado (licenciatura), alto nivel de inglés (TOEFL/IELTS), y ser aceptado en uno de los programas EMJM del consorcio", "https://erasmus-plus.ec.europa.eu/", "2026-10-01", "2027-01-15", "Sep–oct 2026", "Dic 2026–ene 2027", "sep–oct 2027", "Generalmente Cero", "Es una beca para el programa (no la universidad individual). Se aplican a múltiples universidades a la vez.", "6"], ["Sí", "Becas KAUST para maestría y doctorado", "Sí", "Arabia Saudita", "Universidad de Ciencia y Tecnología Rey Abdullah (KAUST)", "Maestría, Doctorado", "Estudiantes internacionales con perfil STEM (incluye latinoamericanos)", "Beca completa: matrícula, alojamiento, seguro médico, estipendio mensual y apoyo para investigación", "Título universitario en ciencias o ingeniería\nPromedio excelente\nNivel avanzado de inglés (TOEFL/IELTS)\nCarta de motivación y dos cartas de recomendación", "https://www.kaust.edu.sa/en/study/applying-to-kaust", "2026-08-15", "2027-01-15", "Mediados de ago 2026", "Ene–feb 2027 (aprox.)", "ago 2027", "Cero (Gratuita)", "Poco conocida en Latinoamérica pero muy generosa. Enfocada en STEM, ingeniería, ciencias de la computación y ciencias naturales.", "7"], ["Sí", "Stipendium Hungaricum", "Sí", "Hungría", "Gobierno de Hungría / Tempus Public Foundation", "Maestría, Doctorado", "Ciudadanos latinoamericanos de países socios (Argentina, Bolivia, Brasil, Chile, Colombia, Ecuador, México, Perú y otros)", "Beca completa: matrícula 100% exenta, estipendio mensual (HUF 43.700 máster / HUF 140.000 doctorado), alojamiento o subsidio, seguro médico.", "Tener la ciudadanía de un país socio\nColombia está en la lista, también por la Alianza del Pacífico y la SEGIB\nSer mayor de 18 años\nEn la convocatoria pasada no podían aplicar los nacidos después del 31 de agosto de 2008\nNo tener ciudadanía húngara ni estatus de refugiada, asilada o residente de larga duración en Hungría\nQue te nomine la entidad de tu país\nEn Colombia es el ICETEX\nCumplir los requisitos académicos y de idioma del programa que se escoja\nSe puede elegir hasta 2 programas, en orden de preferencia\nDespués del cierre no se puede cambiar ni el programa, ni el orden, ni el idioma", "https://stipendiumhungaricum.hu/", "2026-11-17", "2027-01-15", "Mediados de nov 2026 (en 2025: 17 nov)", "15 ene 2027 (aprox.)", "nov 2027", "Cero (Gratuita)", "Obligatorio ser nominado por el Sending Partner del país de origen. Verificar lista oficial de países y el organismo nominador local.", "39 y 59"], ["Sí", "Optiver Foundation Scholarships", "Sí", "Reino Unido", "Universidad de Oxford y Optiver Foundation", "Maestría", "Mujeres de países de ingresos bajos y medios", "Financiamiento para matrícula y costos de vida (verificar el monto exacto, ya que cambia anualmente en la página oficial).", "Postular a una maestría STEM elegible en Oxford antes del plazo del curso y marcar la casilla correspondiente en el formulario\nSe evalúa también el contexto socioeconómico", "https://www.ox.ac.uk/admissions/graduate/fees-and-funding/fees-funding-and-scholarship-search/optiver-foundation-scholarships", "2026-09-01", "2027-01-15", "Sep 2026 (con las postulaciones de Oxford)", "Nov, dic o ene (según el programa)", "sep 2027", "La beca no tiene costo propio; la postulación a Oxford sí tiene tarifa", "El programa está financiado de 2023-24 a 2027-28, así que la cohorte 2027 sería la última prevista. Confirmar si el país de la postulante cuenta como de ingresos bajos o medios.", "67"], ["Sí", "Super KUAS-E Scholarship", "Sí", "Japón", "Kyoto University of Advanced Science (KUAS)", "Pregrado, Maestría, Doctorado", "Estudiantes internacionales que postulan a la Facultad o al Posgrado de Ingeniería de KUAS (programas en inglés)", "100 % de la matrícula, 100 % de la cuota de admisión y ¥1.200.000 al año para gastos personales.", "Al postular a KUAS, marcar el interés en la sección de becas\nSe elige por evaluación integral\nSe revisa cada semestre", "https://www.kuas.ac.jp/en/admission/scholarship/", "2026-10-01", "2027-01-15", "Oct 2026 (pregrado); posgrado según admisión", "Posgrado: ene 2027 (aprox.)", "oct 2027", "Tarifa de admisión de KUAS (por confirmar)", "No es solo para posgrado: también existe en pregrado. Existe además la beca KUAS-E (100 %, 50 % o 30 % de matrícula, sin estipendio).", "76"], ["Sí", "Perimeter Scholars International (PSI)", "Sí", "Canadá", "Perimeter Institute for Theoretical Physics y University of Waterloo", "Maestría", "Graduados en física o matemáticas de cualquier país", "Apoyo para matrícula, alojamiento, comidas, seguro y viaje.", "Pregrado en física o matemáticas, con cursos avanzados de física\nPosible entrevista oral corta", "https://perimeterinstitute.ca/training/masters-program", "2026-10-01", "2027-01-24", "Oct 2026 (aprox.)", "24 ene 2027 (verificar en la página oficial)", "oct 2027", "Sin costo de aplicación", "Admite unas 25-30 personas al año.", "78"], ["Sí", "Beca del Gobierno Chino (CSC) · Posgrado", "Sí", "China", "China Scholarship Council (CSC) / Gobierno de China", "Maestría, Doctorado", "Ciudadanos latinoamericanos con convenios bilaterales", "Beca completa: matrícula, alojamiento, estipendio mensual y seguro médico integral.", "Excelencia académica\nTítulo universitario según nivel\nLímite de edad (~35 máster, ~40 doctorado)\nBuen estado de salud\nPostulación vía embajada china en el país de origen", "https://www.campuschina.org", "2026-11-01", "2027-02-01", "Nov 2026–feb 2027 (vía embajada)", "Feb–abr 2027 (varía por embajada)", "nov 2027", "Varía (generalmente solo tasa de aplicación online)", "Distinta de la beca CSC de idioma ya listada: esta es directamente para el posgrado completo. Programa bilateral vía embajada (Tipo A).", "45"], ["Sí", "Maastricht NL-High Potential", "Sí", "Países Bajos", "Maastricht University y Ministerio de Educación de los Países Bajos", "Maestría", "Estudiantes de fuera de la UE/EEE, de máximo 35 años, con promedio de 7,5/10 o más", "Beca completa de aprox. €34.000 al año: exención de matrícula y estipendio mensual. La habitación asignada es obligatoria.", "Postular a una maestría participante para 2027-2028, sin nacionalidad UE/EEE, sin estudios de grado previos en Países Bajos\nSe prefiere a quien no tiene maestría", "https://www.maastrichtuniversity.nl/maastricht-university-nl-high-potential-scholarship", "2026-10-01", "2027-02-01", "1 oct 2026", "1 feb 2027 (postulación a la maestría antes del 10 dic 2026)", "oct 2027", "Gratuita (la beca)", "Solo la gana el 2 % de quienes postulan.", "72"], ["Sí", "Beca Taiwan ICDF de Educación Superior", "Sí", "Taiwán", "Fondo de Cooperación y Desarrollo Internacional de Taiwán (TaiwanICDF)", "Maestría, Doctorado", "Estudiantes de países socios en desarrollo (incluye varios de Latinoamérica)", "Beca completa: matrícula, alojamiento, seguro, pasajes y estipendio mensual de hasta TWD 20.000 (~$18.000 anuales en gastos).", "Ser ciudadano de país socio en la lista ICDF. Cumplir requisitos de la universidad socia\nSolo se puede aplicar a un programa a la vez\nAplicación online vía sistema ICDF", "https://www.icdf.org.tw/", "2026-12-01", "2027-03-13", "1 dic 2026", "Mar 2027 (en 2026: 13 mar)", "dic 2027", "Cero (Gratuita)", "Restringida a una lista de países socios y a 32 programas en 18 universidades. Verificar si el país está en la lista antes de aplicar. Vía Embajada/Oficina de Taiwán.", "40"], ["Sí", "Becas DGIST · Estudiantes internacionales", "Sí", "Corea del Sur (Daegu)", "DGIST (Daegu Gyeongbuk Institute of Science and Technology)", "Maestría, Doctorado, Pregrado", "Estudiantes internacionales, para pregrado, maestría y doctorado", "Beca completa: matrícula 100 % cubierta, estipendio mensual de 650.000 a 1.170.000 KRW según el nivel (el doctorado recibe más), apoyo para residencia estudiantil y, en pregrado, bonos extra por buen promedio y un pago único para instalarse.", "Pregrado: título de bachiller (no se acepta GED, homeschool ni bachillerato en línea)\nMínimo 10 créditos por semestre para mantener los estipendios\nPosgrado: formulario, diplomas y notas apostillados (notas en inglés o con traducción oficial), cartas de recomendación enviadas por quien recomienda, carta de propósito (SoP)\nInglés opcional en la mayoría de programas\nDoctorado: además, diplomas y notas de pregrado y de maestría", "https://dgist.ac.kr/iadm/sub02_01_02.do", "2026-11-05", "2027-04-22", "Posgrado: 5 nov 2026 · Pregrado: dic 2026", "Posgrado 2.ª ronda: 22 abr 2027 · Pregrado: inicios de feb 2027", "", "Pregrado por confirmar | Posgrado aprox. 50 USD", "contacto: iug@dgist.ac.kr (pregrado) y admission@dgist.ac.kr (posgrado). No hay programas de humanidades ni de ciencias sociales. Es posgrado hay que tomar al menos un curso de coreano", "58"], ["Sí", "Türkiye Bursları · Posgrado", "Sí", "Turquía", "Gobierno de Turquía (YTB)", "Maestría, Doctorado", "Estudiantes internacionales latinoamericanos", "Beca completa: matrícula, alojamiento, seguro médico, estipendio mensual, pasajes ida y vuelta y curso de idioma turco.", "No ser ciudadano turco\nTítulo universitario\nLímite de edad (~30 máster, ~35 doctorado)\nBuen promedio académico\nPostulación 100% online", "https://www.turkiyeburslari.gov.tr/", "2027-01-10", "2027-02-20", "10 ene 2027", "20 feb 2027", "ene 2028", "Cero (Gratuita)", "Distinta de la beca de solo idioma turco ya listada: esta es para el posgrado completo. Muy competitiva. El año de turco es parte de la beca.", "52"], ["Sí", "Becas OEA - Programa de Becas Académicas Regulares", "Sí", "Cualquier país miembro de la OEA", "Organización de los Estados Americanos (OEA)", "Maestría, Doctorado, Especialización", "Ciudadanos de países miembros de la OEA (toda Latinoamérica)", "Cubre matrícula, seguro médico y estipendio mensual para manutención (monto varía por país de destino)", "Ciudadanía de país miembro de la OEA. Título universitario con promedio mínimo de 3.0/4.0 o equivalente\nAdmisión o carta de aceptación de una institución elegible\nNo ser empleado de la OEA", "https://www.oas.org/es/becas/", "2027-01-01", "2027-03-01", "Ene–mar 2027 (aprox.)", "Mar–abr 2027 (aprox.)", "ene 2028", "Cero (Gratuita)", "Una de las becas más reconocidas en Latinoamérica. Muy competitiva. Verificar convocatoria anual en el sitio oficial.", "16"], ["Sí", "Swedish Institute (SISGP)", "Sí", "Suecia", "Instituto Sueco (Gobierno de Suecia)", "Maestría", "Profesionales de países elegibles (Bolivia, Brasil, Colombia, Ecuador, Guatemala, México, Perú)", "Beca completa: matrícula total, estipendio mensual de manutención, subsidio de viaje y seguro.", "Ciudadanía de país elegible\nMínimo 3.000 horas de experiencia laboral\nExperiencia de liderazgo demostrable\nAdmisión a un máster elegible vía universityadmissions.se\nPagar tasa de solicitud", "https://si.se/en/apply/scholarships/swedish-institute-scholarships-for-global-professionals/", "2027-02-08", "2027-02-24", "8 feb 2027", "24 feb 2027", "feb 2028", "Sí (tasa de solicitud de admisión a universidad sueca)", "Doble proceso: primero admisión al máster (cierra 15 ene), luego beca (9-25 feb). Aprox. 300 becas al año. Brasil y Colombia entre los 33-34 países elegibles.", "37"], ["Sí", "Global Korea Scholarship (GKS-G)", "Sí", "Corea del Sur", "Instituto Nacional para la Educación Internacional de Corea (NIIED)", "Maestría, Doctorado, Investigación", "Ciudadanos latinoamericanos menores de 40 años", "Beca completa: matrícula, vuelo redondo, ~900.000-1.000.000 KRW/mes de manutención, seguro médico, curso de coreano y subsidio de instalación.", "No ser ciudadano coreano (ni los padres)\nMenor de 40 años\nTítulo universitario con buen promedio (GPA)\nBuen estado de salud\nVía embajada (Embassy Track) o universidad (University Track), no ambas", "https://www.studyinkorea.go.kr", "2027-02-01", "2027-02-25", "Feb 2027 (vía embajada)", "~25 feb 2027 (varía por embajada)", "feb 2028", "Cero (Gratuita)", "No aplicar a ambas vías (descalifica). El Embassy Track tiene cuota por país. Puntos extra por nivel de coreano o inglés.", "38"], ["Sí", "Government of Ireland (GOI-IES)", "Sí", "Irlanda", "Gobierno de Irlanda / Higher Education Authority", "Maestría, Doctorado", "Estudiantes internacionales de fuera de la UE/EEE (incluye latinoamericanos)", "Estipendio de €10.000 por un año + exención total de matrícula del programa.", "Ser de fuera de la UE/EEE. Tener oferta de admisión en institución irlandesa elegible\nExcelencia académica\nCumplir requisitos de inglés\nIniciar estudios en septiembre", "https://hea.ie/policy/internationalisation/goi-ies/", "2027-02-01", "2027-03-01", "Feb–mar 2027 (aprox.)", "Mar 2027 (aprox.)", "feb 2028", "Cero (Gratuita)", "Cubre 1 año (ideal para másteres de 1 año). Requiere admisión previa en universidad irlandesa. Aprox. 60 becas al año.", "47"], ["Sí", "Becas del Gobierno de Rumania", "Sí", "Rumania", "Ministerio de Asuntos Exteriores de Rumania y Ministerio de Educación", "Pregrado, Maestría, Doctorado", "Ciudadanos de países que no son de la UE (con algunas excepciones)", "Matrícula completa, alojamiento en residencia, estipendio mensual, año preparatorio de rumano gratuito y seguro médico.", "Diplomas y notas, documentos apostillados, postulación solo por la plataforma Study in Romania\nEstudios en rumano después del año preparatorio", "https://scholarships.studyinromania.gov.ro/scholarship-about", "2027-02-01", "2027-03-31", "Feb–mar 2027 (aprox.)", "Finales de mar 2027 (en 2026: 31 mar)", "feb 2028", "Gratuita", "El estipendio es bajo, así que conviene calcular el costo de vida.", "75"], ["Sí", "Australia Awards Scholarships", "Sí", "Australia", "Gobierno de Australia (DFAT)", "Maestría, Doctorado", "Ciudadanos de países elegibles de América Latina y el Caribe (varía por convocatoria)", "Beca completa: matrícula total, pasajes, estipendio de manutención, subsidio de instalación, seguro médico (OSHC) y apoyo académico.", "Ciudadanía de país elegible\nMínimo de experiencia laboral\nCompromiso de regresar al país de origen mínimo 2 años\nCumplir requisitos de inglés (IELTS/TOEFL)\nNo tener ciudadanía australiana", "https://www.dfat.gov.au/people-connections/australia-awards", "2027-02-01", "2027-04-30", "1 feb 2027 (aprox.)", "30 abr 2027 (aprox.)", "", "Cero (Gratuita)", "Verificar cada año qué países de Latam/Caribe son elegibles (la lista cambia). Obligatorio retornar 2 años al país de origen tras graduarse.", "49"], ["Sí", "Rotary Peace Fellowship", "Sí", "EE.UU., Reino Unido, Japón, Suecia, Australia, otros", "The Rotary Foundation", "Maestría, Especialización", "Profesionales latinoamericanos con experiencia en paz y resolución de conflictos", "Beca completa: matrícula, alojamiento, pasajes, gastos de manutención y pasantía de campo.", "Mínimo 3 años de experiencia laboral en paz/desarrollo (máster) o 5 años (certificado)\nDominio del inglés\nCompromiso con la paz\nLiderazgo demostrable\nTítulo universitario", "https://www.rotary.org/en/our-programs/peace-fellowships", "2027-02-01", "2027-05-15", "Feb 2027", "15 may 2027 (aprox.)", "", "Cero (Gratuita)", "Altamente competitiva y enfocada en paz, derechos humanos y resolución de conflictos. Se postula primero a Rotary, no a la universidad.", "48"], ["Sí", "Becas Manaaki New Zealand", "Sí", "Nueva Zelanda", "Ministerio de Relaciones Exteriores y Comercio de Nueva Zelanda (MFAT)", "Maestría, Doctorado, Especialización", "Ciudadanos de países en desarrollo de Latinoamérica y el Caribe elegibles", "Beca completa: matrícula total, estipendio de NZ$615/semana (~NZ$32.000/año), NZ$3.000 de establecimiento, seguro médico y de viaje, pasajes ida y vuelta.", "Ser ciudadano de país elegible de Latinoamérica/Caribe\nMínimo 18 años\nNivel de inglés (IELTS 6.0 o superior)\nCompromiso de regresar al país de origen por mínimo 2 años tras finalizar", "https://www.nzscholarships.govt.nz/", "2027-03-01", "2027-03-31", "1 mar 2027 (aprox.)", "31 mar 2027 (aprox.)", "mar 2028", "Cero (Gratuita)", "El portal puede cerrar antes si se sobrepasa el número de postulaciones por país. Obligatorio retornar 2 años al país de origen.", "36"], ["Sí", "Ewha Global Partnership Program (EGPP)", "Sí", "Corea del sur", "Ewha Womans University", "Pregrado, Maestría, Doctorado", "Mujeres de países en desarrollo de la lista DAC de la OCDE (incluye Latinoamérica). Ni la postulante ni sus padres pueden tener nacionalidad coreana.", "Matrícula completa (incluye la cuota de admisión), alojamiento en residencia universitaria y estipendio.", "Postular por la admisión especial para internacionales y subir el Formulario 4 de beca en el mismo plazo\nPotencial de liderazgo\nPosible entrevista en línea", "https://isa.ewha.ac.kr/oisa/1420/subview.do", "2027-03-01", "2027-04-01", "Mar–abr 2027 (otoño)", "Abr 2027 (aprox., por confirmar)", "", "Tiene tarifa de aplicación a Ewha (ver guía de admisión)", "La beca no es automática: sin el Formulario 4 no entras al proceso de EGPP. Recordar que es solo para mujeres.", "66"], ["Sí", "Beca MEXT · Gobierno de Japón", "Sí", "Japón", "Ministerio de Educación de Japón (MEXT)", "Maestría, Doctorado, Investigación", "Ciudadanos latinoamericanos graduados universitarios", "Beca completa: matrícula, estipendio mensual, vuelo redondo de ida y vuelta. Incluye curso preparatorio de japonés.", "Ciudadanía de país con relaciones diplomáticas con Japón\nTítulo universitario\nLímite de edad (generalmente menor de 35 años)\nBuen estado de salud\nPostulación vía embajada japonesa", "https://www.studyinjapan.go.jp/en/planning/scholarships/mext-scholarships/", "2027-04-01", "2027-05-01", "Abr–may 2027 (por embajada)", "May–jun 2027 (por embajada)", "", "Cero (Gratuita)", "Vía Embajada de Japón en el país de origen. Una de las becas más completas de Asia. No exige IELTS ni japonés obligatorio al aplicar.", "35"], ["Sí", "Invest Your Talent in Italy", "Sí", "Italia", "Ministerio de Asuntos Exteriores de Italia (MAECI) / Uni-Italia", "Maestría", "Ciudadanos de 23 países, entre ellos Argentina, Brasil, Chile, Colombia, México, Paraguay y Perú", "Exención de matrícula + estipendio mensual de €1.200 (9 meses) + curso de italiano + pasantía en empresa italiana.", "Ser residente de país elegible (Brasil, Colombia, México)\nTítulo de pregrado completo o en último año\nNo estar matriculado ya en universidad italiana\nInglés mínimo B2 (IELTS 5.5+ o TOEFL iBT 72+)", "https://investyourtalentapplication.esteri.it", "2027-04-20", "2027-05-11", "Abr 2027 (en 2026: 20 abr)", "May 2027 (en 2026: 11 may)", "", "Cero (Gratuita)", "Solo cubre másteres específicos del programa IYT, no todos los de las universidades socias. Verificar el listado en el portal oficial. ~80-100 becas al año.", "41"], ["Sí", "Becas Alianza del Pacífico", "Sí", "Chile, Colombia, México o Perú", "Alianza del Pacífico (Chile, Colombia, México, Perú)", "Maestría, Doctorado, Investigación", "Ciudadanos de los 4 países de la Alianza del Pacífico", "Mensualidad de manutención, seguro médico, pasajes y matrícula (según convocatoria y país de destino).", "Ser ciudadano de Chile, Colombia, México o Perú\nEstar matriculado o admitido en institución de otro país miembro\nBuen promedio académico\nCumplir requisitos de la convocatoria anual", "https://becas.alianzapacifico.net", "2027-04-01", "2027-05-19", "1 abr 2027 (aprox.)", "19 may 2027 (aprox.)", "", "Cero (Gratuita)", "Exclusiva para ciudadanos de los 4 países de la Alianza del Pacífico. Excelente opción de movilidad intra-regional latinoamericana.", "44"], ["Sí", "Schwarzman Scholars", "Sí", "China (Beijing)", "Schwarzman College / Universidad Tsinghua", "Maestría", "Jóvenes líderes internacionales menores de 29 años (incluye latinoamericanos)", "Beca completa: matrícula, alojamiento, pasajes, estipendio mensual, viajes de estudio y un viaje de inmersión.", "Título universitario\nMenor de 29 años\nInglés avanzado\nLiderazgo excepcional demostrable\nCartas de recomendación\nNo se requiere saber chino", "https://www.schwarzmanscholars.org/", "2027-04-01", "2027-09-01", "Abr–may 2027", "Sep 2027 (aprox.)", "", "Cero (Gratuita)", "Extremadamente competitiva y prestigiosa. Enfocada en liderazgo global. La aplicación cierra antes para algunos países que para otros.", "53"], ["Sí", "Knight-Hennessy Scholars", "Sí", "Estados Unidos (EE. UU.)", "Universidad de Stanford", "Maestría, Doctorado", "Estudiantes internacionales de cualquier país (incluye Latinoamérica)", "Beca completa: matrícula, manutención, materiales académicos, viajes y desarrollo de liderazgo por hasta 3 años.", "Título de pregrado obtenido (generalmente no más de unos años atrás)\nAdmisión (o aplicación simultánea) a un programa de posgrado de Stanford\nLiderazgo, independencia de pensamiento e impacto cívico", "https://knight-hennessy.stanford.edu/", "2027-06-01", "2027-10-01", "Jun–sep 2027", "Oct 2027 (aprox.)", "", "Cero (Gratuita)", "Se aplica a Knight-Hennessy Y al programa de Stanford por separado. Una de las becas de posgrado más prestigiosas de EE.UU. Cubre cualquier disciplina.", "54"], ["Sí", "Becas Türkiye Burslari - Programa de Idioma Turco", "Sí", "Turquía", "Gobierno de Turquía (YTB)", "Idiomas", "Estudiantes y académicos extranjeros (incluye latinoamericanos).", "Generalmente cubre matrícula del curso, alojamiento, seguro médico y un estipendio mensual reducido.", "No ser ciudadano turco, tener un título universitario o ser estudiante avanzado (depende de la convocatoria)", "https://www.turkiyeburslari.gov.tr/", "2027-08-01", "2027-09-01", "Ago–sep 2027 (varía)", "Sep–oct 2027 (varía)", "", "Cero (Gratuita)", "Excelente para aprender un idioma menos común y tener una inmersión cultural completa.", "23"], ["Sí", "Chevening Scholarships", "Sí", "Reino Unido (UK)", "Gobierno del Reino Unido (Foreign, Commonwealth & Development Office)", "Maestría", "Liderazgo emergente de países elegibles (incluye la mayoría de Latinoamérica).", "Cubre 100% la matrícula universitaria, costos de viaje, visa y un estipendio mensual para manutención.", "Tener 2 años de experiencia laboral (post-graduación), un promedio mínimo, demostrar potencial de liderazgo, y haber aplicado a 3 cursos elegibles en el RU", "https://www.chevening.org/", "2027-08-01", "2027-10-01", "Ago–sep 2027", "Oct–nov 2027", "", "Cero (Gratuita)", "Orientada a liderazgo y networking. La experiencia laboral es un requisito estricto.", "15"], ["Sí", "Swiss Government Excellence (ESKAS)", "Sí", "Suiza", "Confederación Suiza – SEFRI / Comisión Federal de Becas para Estudiantes Extranjeros (ESKAS)", "Doctorado, Investigación", "Investigadores jóvenes de más de 180 países que ya terminaron su maestría (incluye Latinoamérica)", "Estipendio mensual (CHF 2.450 en la convocatoria 2027-2028), exención de matrícula, seguro médico, apoyo para alojamiento y pasaje de regreso para países no europeos.", "Maestría terminada antes del 31 de julio de 2027 (30 de junio para ETH Zurich)\nCarta de aceptación de un supervisor académico en Suiza\nPropuesta de investigación\nIdioma: inglés o el idioma de la universidad", "https://www.sbfi.admin.ch/en/swiss-government-excellence-scholarships#Applying-for-a-Swiss-Government-Excellence-Scholarship", "2027-08-01", "2027-11-01", "Ago 2027 (ciclo 2028-2029)", "Nov–dic 2027 (según el país)", "", "Gratuita", "Desde el año 2027-2028 ya no hay becas postdoctorales, y la modalidad de maestría solo existe en artes y para pocos países. Para 2027-2028 probablemente ya cerró en la mayoría de países: preparar para el ciclo que abre en agosto de 2027.", "64"], ["Sí", "Becas la Caixa - Estudios en Europa", "Sí", "España, Europa (UK, Alemania, Francia, otros)", "Fundación la Caixa", "Maestría, Doctorado", "Ciudadanos españoles y residentes en España. También latinoamericanos con residencia legal en España.", "Beca completa: matrícula, estipendio mensual (~1.200-1.700 €), seguro médico, pasaje y otros gastos", "Promedio excelente (top de su clase)\nCarta de admisión en institución elegible\nDominio del idioma del programa\nProyecto académico sólido", "https://becarios.fundacionlacaixa.org/becarios", "2027-09-01", "2027-11-01", "Sep–oct 2027", "Nov–dic 2027 (aprox.)", "", "Cero (Gratuita)", "Una de las becas más prestigiosas de España. Muy exigente. Requiere admisión previa en universidad destino.", "9"], ["Sí", "Gates Cambridge Scholarship", "Sí", "Reino Unido", "Fundación Bill y Melinda Gates / Universidad de Cambridge", "Maestría, Doctorado, Posdoctorado", "Estudiantes internacionales de cualquier país excepto Reino Unido (incluye toda Latinoamérica)", "Beca completa: matrícula, estipendio de mantenimiento anual (~19.000 GBP), pasaje de avión, seguro de salud y subsidios adicionales", "Ser ciudadano de cualquier país excepto UK. Aplicar a un programa de posgrado elegible en Cambridge\nDemostrar excelencia intelectual, liderazgo y compromiso con mejorar la vida de otros\nNivel avanzado de inglés", "https://www.gatescambridge.org/", "2027-09-01", "2027-12-01", "Sep 2027", "Dic 2027 (fuera de EE. UU.)", "", "Cero (Gratuita)", "Considerada una de las becas más prestigiosas del mundo. Extremadamente competitiva. La admisión a Cambridge es independiente de la beca.", "8"], ["Sí", "Helmut Veith Stipend", "Sí", "Austria", "TU Wien (Universidad Técnica de Viena), Wolfgang Pauli Institute", "Maestría", "Mujeres estudiantes de informática de cualquier nacionalidad", "€7.000 al año, hasta por 2 años, más exención de matrícula en la TU Wien.", "Promedio de 1,5 o mejor (escala austriaca)\nCumplir requisitos de admisión a una maestría de informática en inglés de la TU Wien\nCertificado de inglés", "https://www.vcla.at/helmut-veith-stipend/", "2027-11-01", "2027-11-30", "Convocatoria anual", "30 nov 2027 (anual)", "", "Gratuita", "Pendientes si sacan para el 2027, porque en el 2026 la recortaron por falta de presupuesto.", "65"], ["Sí", "Commonwealth Shared Scholarships", "Sí", "Reino Unido", "Commonwealth Scholarship Commission (Gobierno del Reino Unido)", "Maestría", "Ciudadanos de países Commonwealth en desarrollo de Latinoamérica/Caribe (Belice, Guyana, Jamaica, Trinidad y Tobago, entre otros)", "Beca completa: matrícula total, pasajes ida y vuelta, estipendio mensual de manutención, subsidio de instalación y de tesis.", "Ser ciudadano de país Commonwealth en desarrollo elegible\nTítulo de honores 2:1 mínimo\nNo poder costear el estudio en RU. No haber estudiado +1 año en país de altos ingresos\nAplicar vía sistema central CSC", "https://cscuk.fcdo.gov.uk/scholarships/commonwealth-shared-scholarships/", "2027-11-12", "2027-12-08", "12 nov 2027 (aprox.)", "8 dic 2027 (aprox.)", "", "Cero (Gratuita)", "Nicho para Latam: solo aplican países Commonwealth (Belice, Guyana, Jamaica, Trinidad, etc.). No aplica a la mayoría de países hispanohablantes.", "43"], ["Sí", "Becas VLIR-UOS para másteres y cursos de formación", "Sí", "Bélgica (Flandes)", "VLIR-UOS (Consejo Interuniversitario Flamenco de Bélgica)", "Maestría", "Profesionales latinoamericanos de países elegibles (Bolivia, Cuba, Ecuador, Perú, entre otros)", "Beca completa: matrícula, manutención mensual, alojamiento, pasajes, seguro y costos relacionados.", "Ser de país elegible de la lista VLIR-UOS. Admisión al máster o curso elegible\nExperiencia relevante según programa\nLímite de edad en algunos casos", "https://www.vliruos.be/en/scholarships/", "", "", "Varía por programa (oct–feb)", "Varía por programa", "", "Cero (Gratuita)", "Lista de países elegibles limitada: verificar cada año. No todos los países latinoamericanos están incluidos. Fechas varían según el programa elegido.", "46"]];
+const C={"premium": true, "campusTitle": "Aprovecha tu campus premium", "campusItems": [], "opts": [{"hi": true, "h": "¿Quieres acompañamiento 1:1 para postularte a esta beca?", "p": "Agenda tu consulta gratuita para saber cómo podemos ayudarte.", "cta": ["Agenda tu consulta gratuita", "https://calendar.google.com/calendar/u/0/appointments/schedules/AcZssZ3TTXzv-78m5uyVSvBBIEoBGWtcekHjgBfGyqvRGcUyyTBaQGOnSNiUyymtu8xrtAv6Ggs6HStl"]}, {"h": "Ve al campus para seguir explorando todos los recursos premium que tiene", "items": ["Charla mensual exclusiva con becarios internacionales y revisión de sus ensayos de admisión", "Simulacro de entrevistas de admisión en vivo", "Revisión de uno de tus documentos al mes (ensayo o CV)", "Recurso exclusivo mensual con ejemplos de becarios internacionales", "Acceso a todas las masterclasses"], "cta": ["Entra al campus", "https://www.skool.com/escuela-de-becas-5543"]}], "shots": [], "mail": "comunidad@escueladebecas.com", "code": "PREMIUM2027", "sheetCsv": "https://docs.google.com/spreadsheets/d/e/2PACX-1vRWLxLTShsNSenETpW2w6J7C3p20p4dlaasFia9LfBtwx7reKfv7XDabDaXT-kov6YqHKektBQyYJjS/pub?gid=1408669689&single=true&output=csv", "ajustesCsv": "https://docs.google.com/spreadsheets/d/e/2PACX-1vRWLxLTShsNSenETpW2w6J7C3p20p4dlaasFia9LfBtwx7reKfv7XDabDaXT-kov6YqHKektBQyYJjS/pub?gid=2002&single=true&output=csv"};
+const M=['Enero','Febrero','Marzo','Abril','Mayo','Junio','Julio','Agosto','Septiembre','Octubre','Noviembre','Diciembre'];
+const m3=i=>M[i].slice(0,3).toLowerCase();
+const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const short=t=>String(t||'').replace(/\s*\([^)]*\)/g,'').trim();
+const pd=s=>{const g=String(s||'').trim().match(/^(\d{4})-(\d{1,2})-(\d{1,2})/);return g?new Date(+g[1],+g[2]-1,+g[3]):null};
+const fd=d=>d?d.getDate()+' '+m3(d.getMonth())+' '+d.getFullYear():'';
+const t0=new Date();const today=new Date(t0.getFullYear(),t0.getMonth(),t0.getDate());
+const ref=today<new Date(2027,0,1)?new Date(2027,0,1):today;
+const Y=ref.getFullYear();
+document.querySelectorAll('.yr').forEach(e=>e.textContent=Y);
+document.title=document.title.replace(/20\d\d/,Y);
+
+// --- lectura de la hoja: CSV con comillas y saltos de línea ---
+function csv(t){const R=[];let r=[],f='',q=false;for(let i=0;i<t.length;i++){const c=t[i];
+  if(q){if(c==='"'){if(t[i+1]==='"'){f+='"';i++}else q=false}else f+=c}
+  else if(c==='"')q=true;else if(c===','){r.push(f);f=''}else if(c==='\n'||c==='\r'){if(c==='\r'&&t[i+1]==='\n')i++;r.push(f);R.push(r);r=[];f=''}else f+=c}
+  if(f!==''||r.length){r.push(f);R.push(r)}return R}
+const COLS={show:'Mostrar',nombre:'Beca',completa:'Completa',pais:'País destino',org:'Institución',nivel:'Nivel',publico:'Público',benef:'Qué cubre',req:'Requisitos (uno por línea)',link:'Enlace oficial',ap:'Fecha de apertura',ci:'Fecha de cierre',abre:'Abre (texto)',cierra:'Cierra (texto)',proxima:'Próxima convocatoria (si ya cerró)',costo:'Costo de aplicación',notas:'Ten en cuenta'};
+const yes=v=>/^s[ií]/i.test(String(v||'').trim());
+function toBecas(rows){
+  const h=rows[0].map(x=>x.trim());const ix={};for(const k in COLS)ix[k]=h.indexOf(COLS[k]);
+  if(ix.nombre<0)throw new Error('sin columna Beca');
+  return rows.slice(1).map((r,i)=>{const g=k=>ix[k]<0?'':String(r[ix[k]]??'').trim();
+    return{id:i+1,show:g('show'),nombre:g('nombre'),completa:g('completa'),pais:g('pais'),org:g('org'),nivel:g('nivel'),publico:g('publico'),benef:g('benef'),
+      req:g('req').split(/\n+/).map(x=>x.trim()).filter(Boolean),link:/^https?:\/\//.test(g('link'))?g('link'):'',ap:pd(g('ap')),cd:pd(g('ci')),
+      abre:g('abre'),cierra:g('cierra'),proxima:g('proxima'),costo:g('costo'),notas:g('notas')}})
+   .filter(b=>b.nombre&&yes(b.show)&&(!C.premium||yes(b.completa)));
+}
+const Y0=new Date(Y,0,1),Y1=new Date(Y+1,0,1);
+function prep(B){B.forEach(b=>{
+  const nx=b.proxima||(b.cd?m3(b.cd.getMonth())+' '+(b.cd.getFullYear()+1):'');
+  if(!b.ap||!b.cd){b.st='p';b.lab='Fechas por confirmar';}
+  else if(ref>b.cd){b.st='g';b.lab='Ya cerró'+(nx?' · vuelve aprox. '+nx:'');}
+  else{const x=Math.floor((b.cd-ref)/864e5/30.44);b.x=x;
+    if(x<3){b.st='g';b.lab='Cierra pronto'+(b.proxima?' · vuelve aprox. '+b.proxima:'');}
+    else{b.st='v';b.lab='Te quedan '+x+' '+(x===1?'mes':'meses')+' para postularte';}}
+  b.open=!!(b.ap&&b.cd&&b.ap<=ref&&ref<=b.cd);
+  b.grp=!b.ap?'var':b.ap<Y0?(b.cd&&b.cd>=Y0?'antes':'var'):b.ap>=Y1?'luego':'m'+b.ap.getMonth();
+  b.abreT=b.abre||fd(b.ap)||'Por confirmar';b.cierraT=b.cierra||fd(b.cd)||'Por confirmar';
+});return B}
+
+let B=[];
+const chip=b=>`<span class="st ${b.st}">${esc(b.lab)}</span>`;
+function kpis(){const kp=[[B.length,C.premium?'becas completas':'becas en el calendario','k1'],[B.filter(b=>b.open).length,'abiertas hoy','k2'],[B.filter(b=>b.st==='v').length,'a tiempo para postularte','k3'],[B.filter(b=>b.st==='g').length,'cierran pronto o ya cerraron','k4']];
+  document.getElementById('kpis').innerHTML=kp.map(([n,l,k])=>`<div class="kpi ${k}"><b>${n}</b><span>${l}</span></div>`).join('')}
+
+let fst='todas',view='linea',q='';
+const match=b=>(fst==='todas'||b.st===fst)&&(!q||(b.nombre+' '+b.pais+' '+b.org).toLowerCase().includes(q));
+const key=b=>b.ap?b.ap.getTime():9e15;
+const order=(a,b)=>(key(a)-key(b))||((a.cd?a.cd.getTime():9e15)-(b.cd?b.cd.getTime():9e15));
+let shown=[];
+
+function drawLinea(list){
+  const nm=ref.getMonth();
+  const head=`<div class="gr gh"><span></span>${M.map((m,i)=>`<span class="${i===nm?'now':''}">${m.slice(0,3)}</span>`).join('')}</div>`;
+  const rows=list.filter(b=>b.ap&&b.ap<Y1&&(!b.cd||b.cd>=Y0)).map(b=>{
+    const s=b.ap<Y0?1:b.ap.getMonth()+1, e=!b.cd?s:b.cd>=Y1?12:b.cd.getMonth()+1;
+    const txt=(b.ap<Y0?'↤ ':'')+(b.cd?'cierra '+b.cd.getDate()+' '+m3(b.cd.getMonth())+(b.cd>=Y1?' '+b.cd.getFullYear():''):'por confirmar');
+    return `<button class="gr" data-id="${b.id}" aria-label="${esc(b.nombre)}: ${esc(b.lab)}"><span class="gn"><b>${esc(b.nombre)}</b><small>${esc(short(b.pais))}</small></span><span class="bar ${b.st}" style="grid-column:${s+1}/${Math.max(e,s)+2}">${esc(txt)}</span></button>`;
+  }).join('');
+  document.getElementById('gantt').innerHTML=head+(rows||'<p class="empty" style="padding:16px">Ninguna beca coincide con tu búsqueda.</p>');
+  const rest=[['Abren en '+(Y+1),list.filter(b=>b.grp==='luego')],['Fechas variables',list.filter(b=>b.grp==='var')]].filter(x=>x[1].length);
+  document.getElementById('varlist').innerHTML=rest.map(([t,l])=>`<h3>${t}</h3><div class="cards">${l.map(card).join('')}</div>`).join('');
+}
+function card(b){return `<button class="card" data-id="${b.id}"><b>${esc(b.nombre)}</b><small>${esc(short(b.pais))}</small><span class="dt">Abre: ${esc(short(b.abreT))} · Cierra: ${esc(short(b.cierraT))}</span>${chip(b)}</button>`}
+function drawMeses(list){
+  const groups=[['Abiertas desde antes','Convocatorias que abrieron antes de '+Y,'antes'],...M.map((m,i)=>[m,'Abren en '+m.toLowerCase()+' de '+Y,'m'+i]),['Abren en '+(Y+1),'Próximo ciclo','luego'],['Fechas variables','Revisa siempre la página oficial','var']];
+  document.getElementById('v-meses').innerHTML=groups.map(([t,s,g])=>{const l=list.filter(b=>b.grp===g);
+    if(!l.length&&(g==='antes'||g==='luego'||g==='var'))return '';
+    return `<div class="month"><h3>${t}</h3><span>${l.length?l.length+(l.length===1?' beca · ':' becas · ')+s:'Ninguna abre este mes: buen momento para preparar documentos ✎'}</span></div>${l.length?`<div class="cards">${l.map(card).join('')}</div>`:''}`}).join('');
+}
+function draw(){
+  shown=B.filter(match).sort(order);
+  document.getElementById('count').textContent=shown.length+(shown.length===1?' beca':' becas');
+  document.getElementById('v-linea').hidden=view!=='linea';document.getElementById('v-meses').hidden=view!=='meses';
+  view==='linea'?drawLinea(shown):drawMeses(shown);
+}
+
+const dlg=document.getElementById('dlg'),db=document.getElementById('dbody');
+const shots=C.shots||[];
+function openB(id){
+  const b=B.find(x=>String(x.id)===String(id));if(!b)return;
+  const facts=[['Abre',b.abreT],['Cierra',b.cierraT],['Nivel',b.nivel]];if(C.premium)facts.push(['Costo de aplicación',b.costo||'No indica']);
+  const info=[['★ Qué cubre',b.benef],['☺︎ Para quién',b.publico]];if(C.premium&&b.notas)info.push(['✐ Ten en cuenta',b.notas]);
+  const i=shown.findIndex(x=>x.id===b.id),prev=shown[i-1],next=shown[i+1];
+  db.innerHTML=`<div class="dh"><button class="x" id="cls" aria-label="Cerrar">×</button><h2 id="dt">${esc(b.nombre)}</h2><p class="org">${esc(short(b.pais))}${b.org&&b.org!==b.nombre?' · '+esc(b.org):''}</p>${chip(b)}</div>
+  <div class="db">
+   <div class="facts">${facts.map(([k,v])=>`<div class="fact"><b>${k}</b>${esc(v||'—')}</div>`).join('')}</div>
+   <div class="blk"><h3>✎ Requisitos de postulación</h3>${b.req.length?`<ul class="req">${b.req.map(r=>`<li>${esc(r)}</li>`).join('')}</ul>`:'<p>Revisa los requisitos en la página oficial.</p>'}</div>
+   <div class="blk">${info.map(([k,v])=>`<p><b>${k}:</b> ${esc(v||'—')}</p>`).join('')}</div>
+   <div class="blk">${b.link?`<a class="go" href="${esc(b.link)}" target="_blank" rel="noopener">Ir a la convocatoria oficial →</a><div class="url">${esc(b.link)}</div>`:'<p><b>Enlace oficial:</b> consulta la embajada o el organismo de becas de tu país.</p>'}</div>
+   <div class="camp"><h3>${esc(C.campusTitle)}</h3>${C.campusItems.length?`<ul>${C.campusItems.map(x=>`<li>${esc(x)}</li>`).join('')}</ul>`:''}${shots.length?`<div class="shots">${shots.map(([f,c])=>`<figure><img src="${esc(f)}" alt="${esc(c)}" loading="lazy"><figcaption>${esc(c)}</figcaption></figure>`).join('')}</div>`:''}
+    <div class="opts">${C.opts.map(o=>`<div class="opt${o.hi?' hi':''}"><h4>${esc(o.h)}</h4>${o.p?`<p>${esc(o.p)}</p>`:''}${o.items&&o.items.length?`<ul>${o.items.map(x=>`<li>${esc(x)}</li>`).join('')}</ul>`:''}<a class="btn l" href="${esc(o.cta[1])}" target="_blank" rel="noopener">${esc(o.cta[0])} →</a></div>`).join('')}</div></div>
+   <div class="nav">${prev?`<button data-go="${prev.id}">← ${esc(prev.nombre)}</button>`:'<span></span>'}${next?`<button data-go="${next.id}">${esc(next.nombre)} →</button>`:'<span></span>'}</div>
+  </div>`;
+  if(!dlg.open)dlg.showModal();dlg.scrollTop=0;
+  if(location.hash!=='#beca-'+b.id)history.replaceState(null,'','#beca-'+b.id);
+}
+function closeB(){if(dlg.open)dlg.close();}
+dlg.addEventListener('close',()=>{if(location.hash.startsWith('#beca-'))history.replaceState(null,'',location.pathname+location.search)});
+dlg.addEventListener('click',e=>{if(e.target===dlg)return closeB();if(e.target.closest('#cls'))return closeB();const g=e.target.closest('[data-go]');if(g)openB(g.dataset.go)});
+document.getElementById('calendario').addEventListener('click',e=>{const t=e.target.closest('[data-id]');if(t)openB(t.dataset.id)});
+const seg=(id,set)=>document.getElementById(id).addEventListener('click',e=>{const b=e.target.closest('button');if(!b)return;[...e.currentTarget.children].forEach(x=>x.setAttribute('aria-pressed',x===b));set(b.dataset.v);draw()});
+seg('fst',v=>fst=v);seg('fview',v=>{view=v;try{localStorage.setItem('eb-cal-view',v)}catch(e){}});
+document.getElementById('q').addEventListener('input',e=>{q=e.target.value.trim().toLowerCase();draw()});
+{let v=matchMedia('(max-width:700px)').matches?'meses':'linea';try{v=localStorage.getItem('eb-cal-view')||v}catch(e){}view=v==='meses'?'meses':'linea';document.querySelectorAll('#fview button').forEach(x=>x.setAttribute('aria-pressed',x.dataset.v===view))}
+const route=()=>{const m=location.hash.match(/^#beca-(\d+)$/);if(m)openB(m[1])};
+addEventListener('hashchange',route);
+addEventListener('claude:export',e=>e.detail.setRows('#calendario',B.slice().sort(order).map(b=>({Beca:b.nombre,'País':b.pais,Abre:b.abreT,Cierra:b.cierraT,Estado:b.lab,Nivel:b.nivel,Requisitos:b.req.join('; '),'Enlace oficial':b.link||''}))));
+
+function load(rows){try{const nb=prep(toBecas(rows));if(nb.length){B=nb;kpis();draw();route();return true}}catch(e){}return false}
+load(SNAP);
+
+// --- código del premium ---
+const norm=s=>String(s||'').trim().toUpperCase();
+let CODE=norm(C.code);
+const locks=document.querySelectorAll('[data-lock]'),gate=document.getElementById('gate');
+function unlocked(){try{return CODE&&norm(localStorage.getItem('eb-premium-code'))===CODE}catch(e){return false}}
+function gateDraw(){if(!C.premium)return;const ok=unlocked();gate.hidden=ok;locks.forEach(x=>x.hidden=!ok);document.getElementById('kpis').hidden=!ok}
+document.getElementById('gform').addEventListener('submit',e=>{e.preventDefault();const v=norm(document.getElementById('gcode').value);
+  if(v&&v===CODE){try{localStorage.setItem('eb-premium-code',v)}catch(x){}document.getElementById('gerr').textContent='';gateDraw();route()}
+  else document.getElementById('gerr').textContent='Ese código no coincide. Revisa el código en la sección premium de Skool.'});
+gateDraw();
+
+// --- datos en vivo desde Google Sheets (si falla, queda la copia guardada) ---
+const get=u=>fetch(u,{cache:'no-store'}).then(r=>{if(!r.ok)throw 0;return r.text()});
+if(C.sheetCsv)get(C.sheetCsv).then(t=>load(csv(t))).catch(()=>{});
+if(C.premium&&C.ajustesCsv)get(C.ajustesCsv).then(t=>{const r=csv(t).find(x=>/c[oó]digo/i.test(x[0]||''));if(r&&norm(r[1])){CODE=norm(r[1]);gateDraw()}}).catch(()=>{});
+}
+</script>
+</body>
+</html>
